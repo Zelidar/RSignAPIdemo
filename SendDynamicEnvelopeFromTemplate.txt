@@ -12,7 +12,7 @@ SendDynamicEnvelopeFromTemplate
     "TemplateRoleRecipientMapping": [
         {
             "RecipientID": "1",
-            "RecipientEmail": "timgat@gmail.com",
+            "RecipientEmail": "timgat@example.com",
             "RecipientName": "Timothy Gaton"
         }
     ],
