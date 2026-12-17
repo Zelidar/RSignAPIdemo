@@ -5,7 +5,7 @@ Template Details
 StatusMessage: OK
 Message: Template found
 TemplateCode: 60593	
-UserEmail: zaid.el-hoiydi tc@frama.com
+UserEmail: zaid.el-hoiydi tc@example.com
 TemplateName: Rental Contract
 TemplateDescription: Demonstration Rental Contract
 LastModifiedDate: 2024-02-06T08 ;26:00.503	
