@@ -10,3 +10,7 @@ SendDynamicEnvelopeFromTemplate.62650.json
 SendEnvelopeFromTemplate.json
 DemoRentalContract.txt
 GetTemplateInfo.62651.json
+
+# Python bytecode cache
+__pycache__/
+*.pyc
